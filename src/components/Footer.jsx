@@ -19,14 +19,14 @@ const Footer = () => {
             <li><Link to="/cliente">Sou Cliente</Link></li>
             <li><Link to="/seja-franqueado">Sou Franqueado</Link></li>
             <li><Link to="/seja-parceiro">Sou Parceiro</Link></li>
-            <li><Link to="/profissionais-de-consorcio">MEX Club</Link></li>
+            <li><Link to="/profissionais-de-consorcio">Mex Club</Link></li>
           </ul>
         </div>
         <div className="footer-col">
           <h4>EMPRESA</h4>
           <ul>
             <li><Link to="/sobre-a-monteo">Sobre a Monteo</Link></li>
-            <li><Link to="/noticias">Notícias</Link></li>
+            <li><Link to="/noticias">Blog</Link></li>
           </ul>
         </div>
         <div className="footer-col">

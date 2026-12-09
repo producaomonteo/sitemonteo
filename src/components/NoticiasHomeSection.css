@@ -1,5 +1,5 @@
 .noticias-home-section {
-  padding: 24px var(--page-gutter, 20px) 140px;
+  padding: 24px var(--page-gutter, 20px) 120px;
   background: var(--bg-dark);
 }
 
@@ -8,46 +8,52 @@
   margin: 0 auto;
 }
 
-.noticias-home-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 32px;
-  margin-bottom: 56px;
-  text-align: left;
+.insights-card {
+  display: block;
+  padding: 48px 56px;
+  transition: border-color 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.noticias-home-header .label {
+.insights-card:hover {
+  border-color: rgba(168, 112, 86, 0.38);
+  transform: translateY(-3px);
+}
+
+.insights-card .label {
   display: block;
   margin-bottom: 14px;
 }
 
-.noticias-home-title {
+.insights-title {
   font-family: 'Athelas', serif;
-  font-size: 48px;
+  font-size: clamp(30px, 3.6vw, 44px);
   line-height: 1.1;
-  letter-spacing: -0.02em;
   color: var(--white);
-  margin: 0;
-  text-align: left;
+  margin: 0 0 14px;
 }
 
-.noticias-home-link {
-  font-family: 'Effra', sans-serif;
+.insights-text {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.55);
+  max-width: 620px;
+  margin: 0;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(168, 112, 86, 0.25);
+}
+
+.insights-link {
+  display: inline-block;
+  margin-top: 24px;
   font-size: 13px;
   letter-spacing: 0.04em;
-  color: var(--primary);
   font-weight: 600;
   text-transform: uppercase;
-  white-space: nowrap;
-  padding-bottom: 6px;
-  border-bottom: 1px solid rgba(168, 112, 86, 0.3);
-  transition: border-color 0.3s ease, color 0.3s ease;
+  color: var(--primary);
+  transition: color 0.3s ease;
 }
 
-.noticias-home-link:hover {
+.insights-card:hover .insights-link {
   color: var(--white);
-  border-bottom-color: var(--primary);
 }
 
 @media (max-width: 768px) {
@@ -55,14 +61,11 @@
     padding: 16px var(--page-gutter, 20px) 88px;
   }
 
-  .noticias-home-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-    margin-bottom: 40px;
+  .insights-card {
+    padding: 32px 24px;
   }
 
-  .noticias-home-title {
-    font-size: clamp(28px, 7vw, 36px);
+  .insights-text {
+    font-size: 14px;
   }
 }

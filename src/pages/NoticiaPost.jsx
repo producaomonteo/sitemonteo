@@ -193,7 +193,7 @@ const NoticiaPost = () => {
                 Não foi possível carregar essa notícia. Tente novamente mais tarde.
               </p>
               <Link to="/noticias" className="btn btn-outline" style={{ marginTop: 24 }}>
-                Voltar às notícias
+                Voltar ao blog
               </Link>
             </div>
           </section>
@@ -204,7 +204,7 @@ const NoticiaPost = () => {
             <div className="container noticia-state">
               <p className="noticia-state-text">Notícia não encontrada.</p>
               <Link to="/noticias" className="btn btn-outline" style={{ marginTop: 24 }}>
-                Voltar às notícias
+                Voltar ao blog
               </Link>
             </div>
           </section>
@@ -215,7 +215,7 @@ const NoticiaPost = () => {
             <section className="post-hero">
               <div className="container post-hero-content">
                 <nav className="post-breadcrumb-nav" aria-label="Trilha de navegação">
-                  <Link to="/noticias">Notícias</Link>
+                  <Link to="/noticias">Blog</Link>
                   <span className="post-breadcrumb-sep" aria-hidden>|</span>
                   <span>{CATEGORIA_LABELS[noticia.categoria] || 'Notícia'}</span>
                 </nav>

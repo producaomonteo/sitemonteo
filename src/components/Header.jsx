@@ -109,7 +109,7 @@ const Header = () => {
     { name: 'Seja Franqueado', href: '/seja-franqueado' },
     { name: 'Seja Parceiro', href: '/seja-parceiro' },
     { name: 'Profissionais de Consórcio', href: '/profissionais-de-consorcio' },
-    { name: 'Notícias', href: '/noticias' },
+    { name: 'Blog', href: '/noticias' },
     { name: 'Sobre a Monteo', href: '/sobre-a-monteo' }
   ];
 

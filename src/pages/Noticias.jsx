@@ -46,7 +46,7 @@ const Noticias = () => {
     return noticias.filter((n) => n.categoria === filtro);
   }, [noticias, filtro]);
 
-  const pageTitle = 'Notícias | Monteo';
+  const pageTitle = 'Blog | Insights Monteo';
   const pageDescription = 'Estratégia, mercado e conhecimento sobre consórcio, patrimônio e investimentos pela Monteo.';
 
   return (
@@ -63,8 +63,8 @@ const Noticias = () => {
         <section className="page-hero">
           <div className="page-hero-overlay" />
           <div className="container page-hero-content">
-            <span className="label">Conteúdo</span>
-            <h1 className="page-hero-title">Notícias Monteo</h1>
+            <span className="label">Blog</span>
+            <h1 className="page-hero-title">Insights Monteo</h1>
             <p className="page-hero-subtitle">
               Estratégia, mercado e conhecimento para quem quer crescer com inteligência.
             </p>
@@ -106,7 +106,7 @@ const Noticias = () => {
 
             {noticias.length > 0 && noticiasFiltradas.length === 0 && (
               <div className="noticia-state">
-                <p className="noticia-state-text">Nenhuma notícia nesta categoria ainda.</p>
+                <p className="noticia-state-text">Nenhum conteúdo nesta categoria ainda.</p>
               </div>
             )}
 

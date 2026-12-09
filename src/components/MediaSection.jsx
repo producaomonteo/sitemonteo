@@ -32,7 +32,13 @@ const MediaSection = () => {
   return (
     <section className="media-section glass-card">
       <div className="container">
-        <span className="info-label">MONTEO NA MÍDIA</span>
+        <div className="media-header">
+          <span className="info-label">RECONHECIMENTO</span>
+          <h2 className="media-title">Monteo na imprensa</h2>
+          <p className="media-subtitle">
+            Nossa expertise presente nos principais veículos de comunicação do país.
+          </p>
+        </div>
         <div className="logos-wrapper">
           {mediaLogos.map((logo) => (
             <div key={logo.alt} className="media-logo-item">
