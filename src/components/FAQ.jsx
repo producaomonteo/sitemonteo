@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async';
 import React, { useState } from 'react';
 import './FAQ.css';
 
@@ -25,7 +26,7 @@ const faqs = [
   },
   {
     q: 'Como a Monteo é remunerada?',
-    a: 'A Monteo é remunerada através das parcerias comerciais com as administradoras dos produtos utilizados nas estratégias. Nosso foco é construir relações de longo prazo, entregando estratégia, assessoria e acompanhamento aos nossos clientes.'
+    a: 'A Monteo não é uma administradora de consórcios. É um ecossistema especializado em soluções de consórcio, que atua com as principais administradoras do mercado e é remunerada através das parcerias comerciais com elas, pelos produtos utilizados nas estratégias. Nosso foco é construir relações de longo prazo, entregando estratégia, assessoria e acompanhamento aos nossos clientes.'
   },
   {
     q: 'Onde posso aprender mais sobre construção patrimonial através de consórcios?',
@@ -43,22 +44,34 @@ const FAQItem = ({ item }) => {
         <span className="faq-question">{item.q}</span>
         <span className="faq-icon" aria-hidden>{open ? '−' : '+'}</span>
       </button>
-      {open && (
-        <div className="faq-answer">
+      {/* Resposta sempre no HTML (Google e IAs leem); só fica oculta até abrir */}
+      <div className="faq-answer" hidden={!open}>
           <p>{item.a}</p>
           {item.link && (
             <a href={item.link} target="_blank" rel="noopener noreferrer" className="faq-link-btn">
               {item.linkLabel}
             </a>
           )}
-        </div>
-      )}
+      </div>
     </div>
   );
 };
 
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+
 const FAQ = () => (
   <section className="faq-section mesh-bg">
+    <Helmet>
+      <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+    </Helmet>
     <div className="container">
       <div className="section-header reveal-up active">
         <span className="label">DÚVIDAS FREQUENTES</span>

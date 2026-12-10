@@ -57,6 +57,8 @@ const Noticias = () => {
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:type" content="website" />
+        <link rel="canonical" href="https://monteo.com.br/noticias" />
+        <meta property="og:url" content="https://monteo.com.br/noticias" />
       </Helmet>
       <Header />
       <main>

@@ -10,7 +10,14 @@ const StatCounter = ({
   integerPtBR = false,
   scaleBillions = false
 }) => {
-  const [count, setCount] = useState(0);
+  // Começa no número real: o HTML gerado no build (lido por Google e IAs)
+  // mostra o valor certo. A animação a partir de zero só roda no navegador.
+  const initialTarget = (() => {
+    const n = parseFloat(value);
+    if (Number.isNaN(n)) return 0;
+    return scaleBillions ? n * 1e9 : n;
+  })();
+  const [count, setCount] = useState(initialTarget);
   const ref = useRef(null);
   const hasPlayedRef = useRef(false);
   useEffect(() => {
@@ -74,19 +81,19 @@ const InstitutionalProof = () => {
         <div className="proof-stats-grid">
           <div className="proof-stat-item">
             <div className="proof-stat-number-wrap">
-              <h2 className="proof-stat-number">+R$&nbsp;<StatCounter value="1" suffix="" /><span className="proof-stat-unit proof-stat-unit--bi">Bi</span></h2>
+              <p className="proof-stat-number">+R$&nbsp;<StatCounter value="1" suffix="" /><span className="proof-stat-unit proof-stat-unit--bi">Bi</span></p>
             </div>
             <p className="proof-stat-desc">em negócios gerados anualmente pelo Ecossistema Monteo</p>
           </div>
           <div className="proof-stat-item">
             <div className="proof-stat-number-wrap">
-              <h2 className="proof-stat-number">+<StatCounter value="3500" suffix="" integerPtBR /></h2>
+              <p className="proof-stat-number">+<StatCounter value="3500" suffix="" integerPtBR /></p>
             </div>
             <p className="proof-stat-desc">clientes assessorados</p>
           </div>
           <div className="proof-stat-item">
             <div className="proof-stat-number-wrap">
-              <h2 className="proof-stat-number">+<StatCounter value="15" suffix="" /><span className="proof-stat-unit">anos</span></h2>
+              <p className="proof-stat-number">+<StatCounter value="15" suffix="" /><span className="proof-stat-unit">anos</span></p>
             </div>
             <p className="proof-stat-desc">de atuação</p>
           </div>
@@ -98,7 +105,7 @@ const InstitutionalProof = () => {
           </div>
           <div className="proof-stat-item">
             <div className="proof-stat-number-wrap">
-              <h2 className="proof-stat-number">+<StatCounter value="200" suffix="" integerPtBR /></h2>
+              <p className="proof-stat-number">+<StatCounter value="200" suffix="" integerPtBR /></p>
             </div>
             <p className="proof-stat-desc">avaliações 5 estrelas no Google</p>
           </div>

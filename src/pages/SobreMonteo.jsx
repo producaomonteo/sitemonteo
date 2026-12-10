@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import Header from '../components/Header';
 import MediaSection from '../components/MediaSection';
 import ModalCTA from '../components/ModalCTA';
+import { DEFINICAO_MONTEO } from '../components/Seo';
 import recepcaoImg from '../assets/images/recepcao-monteo-2.webp';
 import './PageHero.css';
 import './SobreMonteo.css';
@@ -34,6 +35,7 @@ const SobreMonteo = () => {
             <div className="sobre-historia-text">
               <span className="label section-label">Nossa história</span>
               <h2 className="sobre-historia-title">15 anos transformando o mercado de consórcios.</h2>
+              <p>{DEFINICAO_MONTEO}</p>
               <p>A Monteo nasceu da visão de que o consórcio, quando bem estruturado, é uma das ferramentas mais poderosas de construção de patrimônio. Em 15 anos de atuação, evoluímos de uma operação local para um ecossistema completo que conecta clientes, franqueados, parceiros e profissionais do setor.</p>
               <p>Hoje, com mais de R$ 1,5 bilhão em cartas de crédito sob assessoria e 3.500 clientes atendidos, somos reconhecidos como referência em estrutura, método e estratégia no mercado de consórcios brasileiro.</p>
             </div>

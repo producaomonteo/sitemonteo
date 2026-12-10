@@ -17,6 +17,7 @@ import CulturaSection from './components/CulturaSection';
 import FinalCTA from './components/FinalCTA';
 import Footer from './components/Footer';
 import NoticiasHomeSection from './components/NoticiasHomeSection';
+import Seo from './components/Seo';
 import Cliente from './pages/Cliente';
 import SejaFranqueado from './pages/SejaFranqueado';
 import SejaParceiro from './pages/SejaParceiro';
@@ -46,6 +47,7 @@ const Home = () => {
   const { noticias } = useLoaderData() || { noticias: [] };
   return (
     <div className="monteo-app">
+      <Seo path="/" />
       <Header />
       <main>
         <Hero />
@@ -69,8 +71,9 @@ const Home = () => {
   );
 };
 
-const wrapWithShell = (Page) => (
+const wrapWithShell = (Page, path) => (
   <>
+    <Seo path={path} />
     <Page />
     <Footer />
   </>
@@ -78,12 +81,12 @@ const wrapWithShell = (Page) => (
 
 export const routes = [
   { path: '/', element: <Home />, loader: homeLoader },
-  { path: '/cliente', element: wrapWithShell(Cliente) },
-  { path: '/seja-franqueado', element: wrapWithShell(SejaFranqueado) },
-  { path: '/seja-parceiro', element: wrapWithShell(SejaParceiro) },
-  { path: '/profissionais-de-consorcio', element: wrapWithShell(MexClub) },
-  { path: '/sobre-a-monteo', element: wrapWithShell(SobreMonteo) },
-  { path: '/contato', element: wrapWithShell(Contato) },
+  { path: '/cliente', element: wrapWithShell(Cliente, '/cliente') },
+  { path: '/seja-franqueado', element: wrapWithShell(SejaFranqueado, '/seja-franqueado') },
+  { path: '/seja-parceiro', element: wrapWithShell(SejaParceiro, '/seja-parceiro') },
+  { path: '/profissionais-de-consorcio', element: wrapWithShell(MexClub, '/profissionais-de-consorcio') },
+  { path: '/sobre-a-monteo', element: wrapWithShell(SobreMonteo, '/sobre-a-monteo') },
+  { path: '/contato', element: wrapWithShell(Contato, '/contato') },
   {
     path: '/noticias',
     element: <Noticias />,
