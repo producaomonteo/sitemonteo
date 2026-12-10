@@ -17,15 +17,15 @@ const MexClub = () => {
           <div className="container page-hero-content">
             <span className="label">Profissionais de Consórcio</span>
             <h1 className="page-hero-title">Eleve sua operação<br />ao próximo nível.</h1>
-            <p className="page-hero-subtitle">MEX Club — a comunidade exclusiva para quem já opera no mercado de consórcio e quer escalar.</p>
-            <button type="button" className="btn btn-primary page-hero-btn" onClick={() => window.dispatchEvent(new CustomEvent('openCTAModal', { detail: { origin: 'profissional-de-consorcio' } }))}>Quero entrar no MEX Club</button>
+            <p className="page-hero-subtitle">Mex Club — a comunidade exclusiva para quem já opera no mercado de consórcio e quer escalar.</p>
+            <button type="button" className="btn btn-primary page-hero-btn" onClick={() => window.dispatchEvent(new CustomEvent('openCTAModal', { detail: { origin: 'profissional-de-consorcio' } }))}>Quero entrar no Mex Club</button>
           </div>
         </section>
 
         {/* O QUE É */}
         <section className="page-section">
           <div className="container">
-            <span className="label section-label">O que é o MEX Club</span>
+            <span className="label section-label">O que é o Mex Club</span>
             <h2 className="section-title">Benefícios exclusivos<br />para quem performa</h2>
             <div className="benefits-grid">
               {[
@@ -92,7 +92,7 @@ const MexClub = () => {
               {[
                 { n: '01', title: 'Aplicação', desc: 'Preencha o formulário com seus dados e volume atual de operação.' },
                 { n: '02', title: 'Análise', desc: 'Nossa equipe avalia o seu perfil e entra em contato para uma conversa.' },
-                { n: '03', title: 'Aprovação', desc: 'Aprovado, você recebe acesso completo ao MEX Club e todo seu ecossistema.' },
+                { n: '03', title: 'Aprovação', desc: 'Aprovado, você recebe acesso completo ao Mex Club e todo seu ecossistema.' },
               ].map(s => (
                 <div key={s.n} className="step-card glass-card">
                   <span className="step-number">{s.n}</span>
@@ -107,8 +107,8 @@ const MexClub = () => {
         {/* DIFERENCIAIS */}
         <section className="page-section page-section--alt">
           <div className="container">
-            <span className="label section-label" style={{display:"block",textAlign:"left"}}>Diferenciais MEX Club</span>
-            <h2 className="section-title">Por que fazer parte do MEX Club?</h2>
+            <span className="label section-label" style={{display:"block",textAlign:"left"}}>Diferenciais Mex Club</span>
+            <h2 className="section-title">Por que fazer parte do Mex Club?</h2>
             <div style={{maxWidth:'860px',marginTop:'40px'}}>
               {[
                 { title: 'Comunidade Exclusiva de Alta Performance', desc: 'Conecte-se aos profissionais que mais crescem no mercado de consórcios.' },
@@ -137,7 +137,7 @@ const MexClub = () => {
                                 <section className="page-section form-section" id="formulario">
           <div className="container" style={{display:"flex",flexDirection:"column",alignItems:"center",textAlign:"center"}}>
             <span style={{fontSize:"10px",letterSpacing:"4px",color:"var(--primary)",fontWeight:"700",textTransform:"uppercase",marginBottom:"14px",display:"block"}}>Faça parte</span>
-            <h2 style={{fontFamily:"Athelas,Georgia,serif",fontSize:"clamp(32px,4vw,52px)",color:"var(--white)",marginBottom:"16px",textAlign:"center",letterSpacing:"-0.02em"}}>Quero entrar no MEX Club</h2>
+            <h2 style={{fontFamily:"Athelas,Georgia,serif",fontSize:"clamp(32px,4vw,52px)",color:"var(--white)",marginBottom:"16px",textAlign:"center",letterSpacing:"-0.02em"}}>Quero entrar no Mex Club</h2>
             <p style={{textAlign:"center",marginBottom:"32px",fontSize:"17px",color:"rgba(255,255,255,0.6)",lineHeight:"1.65",maxWidth:"520px"}}>Preencha seus dados e nossa equipe entrará em contato para te apresentar o melhor modelo do mercado.</p>
             <button
               type="button"

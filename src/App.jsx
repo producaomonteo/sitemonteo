@@ -24,6 +24,7 @@ import SejaParceiro from './pages/SejaParceiro';
 import MexClub from './pages/MexClub';
 import SobreMonteo from './pages/SobreMonteo';
 import Contato from './pages/Contato';
+import Imprensa from './pages/Imprensa';
 import Noticias, { noticiasLoader } from './pages/Noticias';
 import NoticiaPost, {
   noticiaPostLoader,
@@ -87,6 +88,7 @@ export const routes = [
   { path: '/profissionais-de-consorcio', element: wrapWithShell(MexClub, '/profissionais-de-consorcio') },
   { path: '/sobre-a-monteo', element: wrapWithShell(SobreMonteo, '/sobre-a-monteo') },
   { path: '/contato', element: wrapWithShell(Contato, '/contato') },
+  { path: '/na-imprensa', element: wrapWithShell(Imprensa, '/na-imprensa') },
   {
     path: '/noticias',
     element: <Noticias />,

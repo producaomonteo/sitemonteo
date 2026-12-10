@@ -32,7 +32,7 @@ const Testimonials = () => {
           <span className="label">DEPOIMENTOS</span>
           <h2 className="title">Histórias reais. Resultados reais.</h2>
           <p className="subtitle">
-            Mais de 3.500 clientes confiaram na Monteo para construir patrimônio com estratégia.
+            Mais de 3.500 clientes confiaram na Monteo para construir patrimônio com estratégia, com NPS 93 de satisfação.
           </p>
         </div>
 

@@ -14,6 +14,7 @@ const fixas = [
   '/seja-franqueado',
   '/contato',
   '/noticias',
+  '/na-imprensa',
   '/investidores',
   '/medicos',
 ];

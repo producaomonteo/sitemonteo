@@ -36,8 +36,8 @@ const SobreMonteo = () => {
               <span className="label section-label">Nossa história</span>
               <h2 className="sobre-historia-title">15 anos transformando o mercado de consórcios.</h2>
               <p>{DEFINICAO_MONTEO}</p>
-              <p>A Monteo nasceu da visão de que o consórcio, quando bem estruturado, é uma das ferramentas mais poderosas de construção de patrimônio. Em 15 anos de atuação, evoluímos de uma operação local para um ecossistema completo que conecta clientes, franqueados, parceiros e profissionais do setor.</p>
-              <p>Hoje, com mais de R$ 1,5 bilhão em cartas de crédito sob assessoria e 3.500 clientes atendidos, somos reconhecidos como referência em estrutura, método e estratégia no mercado de consórcios brasileiro.</p>
+              <p>A Monteo nasceu da visão de que o consórcio, quando bem estruturado, é uma das ferramentas mais poderosas de construção de patrimônio. Fundada em 2011, em 15 anos de atuação evoluímos de uma operação local para um ecossistema completo que conecta clientes, franqueados, parceiros e profissionais do setor.</p>
+              <p>Hoje, com mais de R$ 1 bilhão em negócios por ano no ecossistema mais de 3.500 clientes assessorados e NPS 93 de satisfação, somos reconhecidos como referência em estrutura, método e estratégia no mercado de consórcios brasileiro.</p>
             </div>
           </div>
         </section>
@@ -48,20 +48,20 @@ const SobreMonteo = () => {
             <span className="label section-label">Autoridade em números</span>
             <div className="proof-row proof-row--4">
               <div className="proof-block">
-                <span className="proof-num">R$ 1,5 Bi</span>
-                <span className="proof-desc">em cartas sob assessoria</span>
+                <span className="proof-num">+R$ 1 Bi</span>
+                <span className="proof-desc">em negócios por ano no ecossistema</span>
               </div>
               <div className="proof-block">
-                <span className="proof-num">3.500</span>
-                <span className="proof-desc">clientes atendidos</span>
+                <span className="proof-num">+3.500</span>
+                <span className="proof-desc">clientes assessorados</span>
               </div>
               <div className="proof-block">
                 <span className="proof-num">15 anos</span>
-                <span className="proof-desc">de atuação</span>
+                <span className="proof-desc">de atuação, desde 2011</span>
               </div>
               <div className="proof-block">
                 <span className="proof-num">GPTW</span>
-                <span className="proof-desc">Selo de excelência</span>
+                <a className="proof-desc" href="https://certificadas.gptw.com.br/13358092000128" target="_blank" rel="noopener noreferrer">Empresa certificada Great Place to Work® →</a>
               </div>
             </div>
           </div>
@@ -79,7 +79,7 @@ const SobreMonteo = () => {
               <button type="button" className="btn btn-primary" onClick={() => window.dispatchEvent(new CustomEvent('openCTAModal', { detail: { origin: 'cliente' } }))}>Quero ser cliente</button>
               <button type="button" className="btn btn-outline" onClick={() => window.dispatchEvent(new CustomEvent('openCTAModal', { detail: { origin: 'franqueado' } }))}>Quero ser franqueado</button>
               <button type="button" className="btn btn-outline" onClick={() => window.dispatchEvent(new CustomEvent('openCTAModal', { detail: { origin: 'parceiro' } }))}>Quero ser parceiro</button>
-              <button type="button" className="btn btn-outline" onClick={() => window.dispatchEvent(new CustomEvent('openCTAModal', { detail: { origin: 'profissional-de-consorcio' } }))}>Quero ser MEX Club</button>
+              <button type="button" className="btn btn-outline" onClick={() => window.dispatchEvent(new CustomEvent('openCTAModal', { detail: { origin: 'profissional-de-consorcio' } }))}>Quero ser Mex Club</button>
             </div>
           </div>
         </section>

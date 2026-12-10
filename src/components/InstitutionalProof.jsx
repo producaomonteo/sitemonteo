@@ -99,9 +99,11 @@ const InstitutionalProof = () => {
           </div>
           <div className="proof-stat-item">
             <div className="proof-stat-number-wrap">
-              <img src={gptwLogo} alt="Great Place to Work" className="proof-gptw-logo" />
+              <a href="https://certificadas.gptw.com.br/13358092000128" target="_blank" rel="noopener noreferrer" aria-label="Ver certificação Great Place to Work da Monteo">
+                <img src={gptwLogo} alt="Selo Great Place to Work: Monteo certificada" className="proof-gptw-logo" />
+              </a>
             </div>
-            <p className="proof-stat-desc">Great Place to Work®</p>
+            <p className="proof-stat-desc">Empresa certificada Great Place to Work®</p>
           </div>
           <div className="proof-stat-item">
             <div className="proof-stat-number-wrap">

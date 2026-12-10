@@ -12,10 +12,19 @@ const PremioSection = () => {
             Eleita a Melhor Empresa de Consórcio Imobiliário do Brasil
           </h2>
           <p className="premio-text">
-            No Real Estate Awards 2026, a Monteo foi reconhecida nacionalmente por
-            uma trajetória construída com resultados, excelência e a confiança de
-            clientes, parceiros e de todo o nosso time.
+            No Real Estate Awards 2026, premiação promovida pela ATrinca, a Monteo
+            venceu na categoria Consórcio Imobiliário do Ano, reconhecida nacionalmente por uma trajetória
+            construída com resultados, excelência e a confiança de clientes,
+            parceiros e de todo o nosso time.
           </p>
+          <a
+            className="premio-link"
+            href="https://thepresident.com.br/real-estate-awards-sao-paulo-2026/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver matéria sobre a premiação (The President) →
+          </a>
         </div>
 
         <div className="premio-media">

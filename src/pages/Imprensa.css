@@ -1,0 +1,55 @@
+.imprensa-lista {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 860px;
+}
+
+.imprensa-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.imprensa-item:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.imprensa-link {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  text-align: left;
+  padding: 28px 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.imprensa-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.imprensa-veiculo {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.imprensa-titulo {
+  font-family: 'Athelas', serif;
+  font-size: clamp(20px, 2.2vw, 26px);
+  line-height: 1.3;
+  color: var(--white);
+  transition: opacity 0.2s ease;
+}
+
+.imprensa-ler {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.imprensa-link:hover .imprensa-titulo {
+  opacity: 0.75;
+}

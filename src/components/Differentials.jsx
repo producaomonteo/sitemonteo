@@ -35,7 +35,7 @@ const AUDIENCES = [
     id: 'profissional-de-consorcio',
     label: 'Profissionais de Consórcio',
     items: [
-      { title: 'Comunidade Exclusiva de Alta Performance', desc: 'Conecte-se aos profissionais que mais crescem no mercado de consórcios — o MEX Club.' },
+      { title: 'Comunidade Exclusiva de Alta Performance', desc: 'Conecte-se aos profissionais que mais crescem no mercado de consórcios — o Mex Club.' },
       { title: 'Mentoria e Desenvolvimento Contínuo', desc: 'Aprenda diretamente com especialistas e referências nacionais em vendas, gestão e crescimento.' },
       { title: 'Treinamentos Semanais', desc: 'Acesso constante a estratégias, processos e práticas que aceleram resultados.' },
       { title: 'Modelo de Remuneração Diferenciado', desc: 'Maiores comissões do mercado, inclusive sobre crédito integral em vendas de parcelas reduzidas.' },

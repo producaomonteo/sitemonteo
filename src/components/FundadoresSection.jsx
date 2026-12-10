@@ -3,7 +3,7 @@ import fotoFundadores from '@Imagens/foto-fundadores.webp';
 import './FundadoresSection.css';
 
 const selos = [
-  'Autores pela Alta Books',
+  'Autores do livro Receita de Sucesso (Alta Books)',
   'Hosts do Receita de Sucesso Podcast',
 ];
 
@@ -30,8 +30,9 @@ const FundadoresSection = () => {
 
             <div className="fundadores-text">
               <p>
-                <strong>Juciel Oliveira</strong> e <strong>Karen Hasse</strong>{' '}
-                fundaram a Monteo com um objetivo claro: transformar o consórcio
+                <strong>Juciel Oliveira</strong> (fundador) e{' '}
+                <strong>Karen Hasse</strong> (cofundadora e vice-presidente)
+                criaram a Monteo em 2011 com um objetivo claro: transformar o consórcio
                 em uma ferramenta de construção patrimonial e criar um ecossistema
                 capaz de acelerar clientes, empresas e profissionais do mercado.
               </p>

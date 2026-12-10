@@ -18,6 +18,10 @@ const Cliente = () => {
           <div className="container page-hero-content">
             <span className="label">Para quem quer crescer</span>
             <h1 className="page-hero-title">Estruture seu patrimônio<br />com estratégia.</h1>
+            <p className="page-hero-subtitle">
+              A Monteo oferece assessoria estratégica em consórcio imobiliário para quem quer construir patrimônio.
+              Cuidamos de tudo, do diagnóstico à utilização do crédito, com gestão completa e acompanhamento pós-venda.
+            </p>
             <button type="button" className="btn btn-primary page-hero-btn" onClick={() => window.dispatchEvent(new CustomEvent('openCTAModal', { detail: { origin: 'cliente' } }))}>Falar com especialista</button>
           </div>
         </section>
@@ -28,9 +32,12 @@ const Cliente = () => {
             <span className="label section-label" style={{display:"block",textAlign:"center"}}>Como funciona</span>
             <div className="steps-grid">
               {[
-                { n: '01', title: 'Diagnóstico', desc: 'Entendemos sua situação financeira atual, seus objetivos e o melhor caminho para chegar lá.' },
-                { n: '02', title: 'Planejamento personalizado', desc: 'Montamos uma estratégia sob medida com as melhores ferramentas do mercado de consórcio.' },
-                { n: '03', title: 'Acompanhamento e assessoria na execução', desc: 'Estamos ao seu lado em cada etapa, do planejamento à conquista do seu objetivo.' },
+                { n: '01', title: 'Diagnóstico patrimonial', desc: 'Entendemos sua situação financeira atual, seus objetivos e o melhor caminho para chegar lá.' },
+                { n: '02', title: 'Planejamento da estratégia', desc: 'Definimos cartas, prazos e administradoras numa estratégia sob medida para o seu objetivo.' },
+                { n: '03', title: 'Contratação com as administradoras parceiras', desc: 'Contratamos com as principais administradoras do mercado. A Monteo não é administradora: escolhemos o que de fato serve a você.' },
+                { n: '04', title: 'Gestão ativa das cotas e lances', desc: 'Acompanhamos cada cota e conduzimos a estratégia de lances para acelerar a contemplação.' },
+                { n: '05', title: 'Contemplação e uso do crédito', desc: 'Apoiamos a compra do imóvel ou a negociação da carta contemplada no mercado.' },
+                { n: '06', title: 'Acompanhamento pós-venda', desc: 'Um especialista dedicado segue ao seu lado depois da contemplação, em toda a jornada patrimonial.' },
               ].map(s => (
                 <div key={s.n} className="step-card glass-card">
                   <span className="step-number">{s.n}</span>
@@ -46,18 +53,22 @@ const Cliente = () => {
         <section className="page-section page-section--alt">
           <div className="container">
             <span className="label section-label" style={{display:"block",textAlign:"center"}}>Números que provam</span>
-            <div className="proof-row">
+            <div className="proof-row proof-row--4">
               <div className="proof-block">
-                <span className="proof-num">R$ 1,5 Bi</span>
-                <span className="proof-desc">em cartas sob assessoria</span>
+                <span className="proof-num">+R$ 1 Bi</span>
+                <span className="proof-desc">em negócios por ano no ecossistema</span>
               </div>
               <div className="proof-block">
-                <span className="proof-num">3.500</span>
-                <span className="proof-desc">clientes atendidos</span>
+                <span className="proof-num">+3.500</span>
+                <span className="proof-desc">clientes assessorados</span>
               </div>
               <div className="proof-block">
                 <span className="proof-num">15 anos</span>
-                <span className="proof-desc">de atuação</span>
+                <span className="proof-desc">de atuação, desde 2011</span>
+              </div>
+              <div className="proof-block">
+                <span className="proof-num">NPS 93</span>
+                <span className="proof-desc">satisfação dos clientes</span>
               </div>
             </div>
           </div>

@@ -28,7 +28,7 @@ export const SEO_PAGES = {
   '/profissionais-de-consorcio': {
     title: 'Mex Club: Ecossistema para Profissionais de Consórcio | Monteo',
     description:
-      'MEX Club, a comunidade da Monteo para quem já opera no mercado de consórcio e quer escalar com tecnologia, capacitação e inteligência comercial.',
+      'Mex Club, a comunidade da Monteo para quem já opera no mercado de consórcio e quer escalar com tecnologia, capacitação e inteligência comercial.',
   },
   '/seja-parceiro': {
     title: 'Parceria Comercial em Consórcios | Monteo',
@@ -39,6 +39,11 @@ export const SEO_PAGES = {
     title: 'Franquia de Consórcio: Estruture e Escale sua Operação | Monteo',
     description:
       'Franquia Monteo: construa uma operação de consórcio sólida, com marca, treinamento, estrutura e gestão para crescer e escalar.',
+  },
+  '/na-imprensa': {
+    title: 'Monteo na imprensa: matérias sobre consórcio e patrimônio',
+    description:
+      'Matérias da InfoMoney, Band, IstoÉ e Terra com a Monteo e seus especialistas sobre consórcio imobiliário, construção patrimonial e mercado.',
   },
   '/contato': {
     title: 'Contato | Monteo',

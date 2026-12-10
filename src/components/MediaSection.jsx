@@ -3,6 +3,7 @@ import logoTerra from '@Imagens/Logo Terra (1).svg';
 import logoIstoe from '../assets/images/logo-istoe.png';
 import logoBand from '../assets/images/logo-band.png';
 import logoInfoMoney from '@Imagens/Logo-Info-Money.svg';
+import { Link } from 'react-router-dom';
 import './MediaSection.css';
 
 const mediaLogos = [
@@ -59,6 +60,9 @@ const MediaSection = () => {
               </a>
             </div>
           ))}
+        </div>
+        <div className="media-todas">
+          <Link to="/na-imprensa" className="media-todas-link">Confira todas as matérias →</Link>
         </div>
       </div>
     </section>

@@ -142,3 +142,19 @@
   opacity: 1 !important;
   transform: scale(1.05);
 }
+
+.media-todas {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.media-todas-link {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.media-todas-link:hover {
+  color: #fff;
+}
