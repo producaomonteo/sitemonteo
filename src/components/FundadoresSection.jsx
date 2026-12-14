@@ -30,7 +30,7 @@ const FundadoresSection = () => {
 
             <div className="fundadores-text">
               <p>
-                <strong>Juciel Oliveira</strong> (fundador) e{' '}
+                <strong>Juciel Oliveira</strong> (fundador e CEO) e{' '}
                 <strong>Karen Hasse</strong> (cofundadora e vice-presidente)
                 criaram a Monteo em 2011 com um objetivo claro: transformar o consórcio
                 em uma ferramenta de construção patrimonial e criar um ecossistema

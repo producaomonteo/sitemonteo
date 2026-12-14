@@ -36,7 +36,7 @@ const Imprensa = () => {
         <section className="page-section">
           <div className="container">
             <ul className="imprensa-lista">
-              {MATERIAS.map((m) => (
+              {[...MATERIAS].sort((a, b) => (b.data || '').localeCompare(a.data || '')).map((m) => (
                 <li key={m.url} className="imprensa-item">
                   <a href={m.url} target="_blank" rel="noopener noreferrer" className="imprensa-link">
                     <span className="imprensa-meta">

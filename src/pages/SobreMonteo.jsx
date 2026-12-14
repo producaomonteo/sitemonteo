@@ -61,7 +61,7 @@ const SobreMonteo = () => {
               </div>
               <div className="proof-block">
                 <span className="proof-num">GPTW</span>
-                <a className="proof-desc" href="https://certificadas.gptw.com.br/13358092000128" target="_blank" rel="noopener noreferrer">Empresa certificada Great Place to Work® →</a>
+                <a className="proof-desc" href="https://certificadas.gptw.com.br/13358092000128" target="_blank" rel="noopener noreferrer">Certificada Great Place to Work® pelo 3º ano consecutivo →</a>
               </div>
             </div>
           </div>

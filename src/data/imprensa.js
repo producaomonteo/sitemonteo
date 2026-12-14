@@ -1,5 +1,11 @@
-// Matérias com a Monteo na imprensa. Para incluir uma nova, adicione no topo da lista.
+// Matérias com a Monteo na imprensa. Para incluir uma nova, adicione em qualquer posição: a página ordena por data.
 export const MATERIAS = [
+  {
+    veiculo: 'Maringá Post',
+    titulo: 'Monteo conquista GPTW pelo 3º ano consecutivo e alcança nota 95 na avaliação dos colaboradores',
+    data: '2026-09-16',
+    url: 'https://maringapost.com.br/2026/09/16/monteo-conquista-gptw-pelo-3o-ano-consecutivo-e-alcanca-nota-95-na-avaliacao-dos-colaboradores/',
+  },
   {
     veiculo: 'InfoMoney',
     titulo: 'Quando o consórcio é mais vantajoso que o financiamento? Especialistas respondem',
@@ -29,6 +35,12 @@ export const MATERIAS = [
     titulo: 'Consórcio em tempos de juros altos: quando ele vale mais a pena do que financiamento?',
     data: '2026-09-15',
     url: 'https://www.infomoney.com.br/consumo/consorcio-juros-altos/',
+  },
+  {
+    veiculo: 'Maringá Post',
+    titulo: 'A melhor empresa de consórcio imobiliário do Brasil é maringaense',
+    data: '2026-08-11',
+    url: 'https://maringapost.com.br/2026/08/11/a-melhor-empresa-de-consorcio-imobiliario-do-brasil-e-maringaense/',
   },
   {
     veiculo: 'InfoMoney',
