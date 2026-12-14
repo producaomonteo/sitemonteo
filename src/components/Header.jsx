@@ -121,7 +121,7 @@ const Header = () => {
         <div className="header-container">
           <div className="logo-section">
             <Link to="/">
-              <img src={logoSrc} alt="Monteo Investimentos" className="logo" />
+              <img src={logoSrc} alt="Monteo" className="logo" />
             </Link>
           </div>
 
